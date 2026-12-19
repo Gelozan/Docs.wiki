@@ -1,1 +1,8 @@
-Welcome to the Docs wiki!
+### Навигация
+
+* [Главная](Home)
+* **Документация**
+  * [Быстрый старт](Getting-Started)
+  * [Описание API](API-Reference)
+* **Исходный код**
+  * [Основной скрипт](src/main.py)
